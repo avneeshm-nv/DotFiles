@@ -1,0 +1,36 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  // Editor
+  "sticky_scroll": {
+    "enabled": true
+  },
+  "git_panel": {
+    "dock": "left"
+  },
+  "icon_theme": "Zed (Default)",
+  "vim_mode": true,
+  "base_keymap": "VSCode",
+  "ui_font_size": 16,
+  "buffer_font_size": 15,
+  "theme": {
+    "mode": "dark",
+    "light": "One Dark",
+    "dark": "Ayu Dark"
+  },
+  "vim": {
+    "toggle_relative_line_numbers": true
+  },
+  // Collapse agent outputs
+  "agent": {
+    "thinking_display": "always_collapsed",
+    "expand_terminal_card": false,
+    "expand_edit_card": false
+  }
+}
