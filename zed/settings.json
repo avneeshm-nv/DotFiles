@@ -7,12 +7,9 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
-  // Editor
+  // Editor settings
   "sticky_scroll": {
     "enabled": true
-  },
-  "git_panel": {
-    "dock": "left"
   },
   "icon_theme": "Zed (Default)",
   "vim_mode": true,
@@ -27,10 +24,28 @@
   "vim": {
     "toggle_relative_line_numbers": true
   },
+  // Panels
+  "project_panel": {
+    "hide_gitignore": false,
+    "dock": "left"
+  },
+  "outline_panel": {
+    "dock": "left"
+  },
+  "collaboration_panel": {
+    "dock": "left"
+  },
+  "git_panel": {
+    "dock": "left"
+  },
   // Collapse agent outputs
   "agent": {
     "thinking_display": "always_collapsed",
     "expand_terminal_card": false,
     "expand_edit_card": false
-  }
+  },
+  // Find files that are ignored by `.gitignore` too
+  "file_finder": {
+      "include_ignored": "all"
+    }
 }
